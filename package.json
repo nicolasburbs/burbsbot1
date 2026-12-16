@@ -2,9 +2,12 @@
   "name": "monica",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "bot.mjs",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node bot.mjs"
+  },
+  "engines": {
+    "node": ">=20"
   },
   "keywords": [],
   "author": "",

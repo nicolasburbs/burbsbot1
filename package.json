@@ -1,0 +1,22 @@
+{
+  "name": "monica",
+  "version": "1.0.0",
+  "description": "",
+  "main": "bot.mjs",
+  "scripts": {
+    "start": "node bot.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "baileys": "^7.2.3",
+    "ffmpeg-static": "^5.3.0",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.35.6"
+  }
+}
